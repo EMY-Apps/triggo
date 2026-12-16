@@ -20,9 +20,7 @@ public partial class App : Application
     protected override void OnStartup(StartupEventArgs e)
     {
         // Görüntü alma modu hiçbir şey kurmadığı ve yazmadığı için çalışan kopyayla yan yana açılabilir
-        // --demo: README'deki tanıtım GIF'leri için kare kaydı (görüntü alma moduyla aynı kurallar)
-        var demo = e.Args.Contains("--demo");
-        var snapIdx = Array.IndexOf(e.Args, demo ? "--demo" : "--snap");
+        var snapIdx = Array.IndexOf(e.Args, "--snap");
 
         // Tek kopya: ikinci açılış var olan pencereyi öne getirir
         // (--restart: önceki kopyanın kapanmasını birkaç saniye bekle)
@@ -81,7 +79,7 @@ public partial class App : Application
         {
             // Ekrana dokunmadan arayüz görüntüleri üret (README ve test için)
             var dir = snapIdx + 1 < e.Args.Length ? e.Args[snapIdx + 1] : "screenshots";
-            _ = demo ? _window.RunDemos(dir) : _window.RunSnapshots(dir);
+            _ = _window.RunSnapshots(dir);
             return;
         }
 
