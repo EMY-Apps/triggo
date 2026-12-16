@@ -25,6 +25,46 @@
 
 ---
 
+## English
+
+**Triggo** is a simple, modern, source-available automation app for Windows, built around one sentence:
+**WHEN THIS HAPPENS → *(optional)* ONLY IF → DO THIS.**
+
+Press a hotkey to type your password, type `;mail` to insert your email, use a mouse side button to close a tab only while the app you pick is in front, open an app and *tap a text on screen*, open sites every weekday at 09:00, lock the PC when idle — no code, no scripts.
+
+<p align="center">
+  <img src="docs/demo/en/olustur.gif" width="820" alt="Creating a macro: pick a trigger, add an action, save">
+</p>
+
+- **21 triggers:** any key combination — classic hotkeys, a single key or letter, or several keys pressed together like `A + E` or `A + S + D`; typed abbreviation; mouse button; app opened/closed/focused; time of day; interval; idle; clipboard changed; USB drive plugged/removed; file changed in a folder; power plugged/unplugged/battery low; PC locked/unlocked; network up/down; **voice command**; **a setting changes** (Wi-Fi, Bluetooth, sound, mic, dark theme, internet); joined a Wi-Fi network; **desktop / Start menu shortcut**; startup; manual.
+- **12 conditions** (each invertible): app in front, window title, app running, time range, weekdays, clipboard contains, file exists, plugged in, **text visible on screen**, **a setting is on** (Wi-Fi, Bluetooth…), on a Wi-Fi network, battery / volume / brightness level.
+- **Actions:** type text (with variables) or a password (DPAPI-encrypted), press / hold keys, transform selected text, **translate** text into 100 languages (online), click / move / drag / scroll, **tap on a text** and **wait for a text** (UI Automation with OCR fallback), screenshot, open app/file/website, focus / arrange / close windows, **repeat** (N times or until stopped), ask to continue, run or toggle another macro, clipboard, write to file, notification, sound, media & volume, system (lock, screen off, sleep, restart, shut down), **Windows settings** (Wi-Fi, Bluetooth, volume, mic mute, brightness, dark / light theme, power mode, wallpaper, connect to Wi-Fi), PowerShell command.
+- **Steps run in order:** numbered, drag to reorder, insert between steps; the running step lights up.
+- **Simple by default, detailed on demand:** a ⌄ arrow everywhere opens far more options — advanced steps in the picker, per-step delay / skip on error / disable, per-macro behaviour when re-triggered, cooldown and run notification.
+- **Voice commands (optional, off by default):** recognized fully offline on this PC (Vosk, small models, 20 languages); optionally teach it your voice so only you can trigger commands. You don't have to say a command word for word (other wordings and synonyms work), while opposites and ordinary sentences never trigger it. The microphone is never touched while it is off.
+- **Private by design:** no network access except the one-time voice pack download when you turn voice commands on, and a **Translate** step, which sends only the text to translate to Google Translate when it runs; no telemetry; the keyboard hook only exists when you use abbreviations or letter-based key triggers, and keeps the last 64 typed chars in memory only.
+- **Install:** one-click `Triggo-Setup.exe` (no admin, no questions), the PowerShell one-liner below, or the portable `Triggo.exe` (data lives next to it in `data\`). Every release also has the `Source code (zip)`.
+- **Light and dark theme**, following Windows by default (Settings → Theme), switches instantly.
+- **100 languages** (Settings → Language), with right-to-left layout for Arabic, Persian, Hebrew, Urdu…; fully translated so far: Turkish, English, German, Spanish, French, Arabic. Missing strings fall back to English.
+
+<p align="center">
+  <img src="docs/screenshots/en/02-liste.png" width="720" alt="Triggo in English">
+</p>
+
+<p align="center">
+  <img src="docs/demo/en/adimlar.gif" width="720" alt="Inserting a step and watching the steps run in order">
+  <br><br>
+  <img src="docs/demo/en/cevir.gif" width="720" alt="Searching the picker and adding a Translate step">
+</p>
+
+Build: `dotnet run --project src/Triggo`, tests: `dotnet test`, release build: `./build.ps1`. To add an action, add a `StepDef` in `Core/Catalog.cs` and a `case` in `Engine.RunAction`.
+
+**License:** source-available, all rights reserved by emy-apps. You may read and audit the code, use official releases for free and build it for yourself; modifying it and publishing, re-uploading, distributing, selling or reusing it elsewhere is not allowed without written permission. See [LICENSE](LICENSE).
+
+---
+
+## Türkçe
+
 Triggo'da her şey tek bir cümleye dayanır:
 
 > **BU OLUNCA** → *(opsiyonel)* **EĞER** → **BUNLARI YAP**
@@ -246,41 +286,3 @@ Hata bildirimleri ve öneriler memnuniyetle karşılanır.
 ## Lisans
 
 **Kaynak kodu görülebilir, tüm hakları emy-apps’e aittir.** Kodu okuyabilir ve denetleyebilir, resmi sürümleri ücretsiz kullanabilir, kendi bilgisayarında kendin için derleyebilirsin. Kodu değiştirip yayınlamak, yeniden yüklemek, dağıtmak, satmak ya da başka bir projede kullanmak yazılı izin olmadan yasaktır. Ayrıntılar: [LICENSE](LICENSE).
-
----
-
-## English
-
-**Triggo** is a simple, modern, source-available automation app for Windows, built around one sentence:
-**WHEN THIS HAPPENS → *(optional)* ONLY IF → DO THIS.**
-
-Press a hotkey to type your password, type `;mail` to insert your email, use a mouse side button to close a tab only while the app you pick is in front, open an app and *tap a text on screen*, open sites every weekday at 09:00, lock the PC when idle — no code, no scripts.
-
-<p align="center">
-  <img src="docs/demo/en/olustur.gif" width="820" alt="Creating a macro: pick a trigger, add an action, save">
-</p>
-
-- **21 triggers:** any key combination — classic hotkeys, a single key or letter, or several keys pressed together like `A + E` or `A + S + D`; typed abbreviation; mouse button; app opened/closed/focused; time of day; interval; idle; clipboard changed; USB drive plugged/removed; file changed in a folder; power plugged/unplugged/battery low; PC locked/unlocked; network up/down; **voice command**; **a setting changes** (Wi-Fi, Bluetooth, sound, mic, dark theme, internet); joined a Wi-Fi network; **desktop / Start menu shortcut**; startup; manual.
-- **12 conditions** (each invertible): app in front, window title, app running, time range, weekdays, clipboard contains, file exists, plugged in, **text visible on screen**, **a setting is on** (Wi-Fi, Bluetooth…), on a Wi-Fi network, battery / volume / brightness level.
-- **39 actions:** type text (with variables) or a password (DPAPI-encrypted), press / hold keys, transform selected text, **translate** text into 100 languages (online), click / move / drag / scroll, **tap on a text** and **wait for a text** (UI Automation with OCR fallback), screenshot, open app/file/website, focus / arrange / close windows, **repeat** (N times or until stopped), ask to continue, run or toggle another macro, clipboard, write to file, notification, sound, media & volume, system (lock, screen off, sleep, restart, shut down), **Windows settings** (Wi-Fi, Bluetooth, volume, mic mute, brightness, dark / light theme, power mode, wallpaper, connect to Wi-Fi), PowerShell command.
-- **Steps run in order:** numbered, drag to reorder, insert between steps; the running step lights up.
-- **Simple by default, detailed on demand:** a ⌄ arrow everywhere opens far more options — advanced steps in the picker, per-step delay / skip on error / disable, per-macro behaviour when re-triggered, cooldown and run notification.
-- **Voice commands (optional, off by default):** recognized fully offline on this PC (Vosk, small models, 20 languages); optionally teach it your voice so only you can trigger commands. You don't have to say a command word for word (other wordings and synonyms work), while opposites and ordinary sentences never trigger it. The microphone is never touched while it is off.
-- **Private by design:** no network access except the one-time voice pack download when you turn voice commands on, and a **Translate** step, which sends only the text to translate to Google Translate when it runs; no telemetry; the keyboard hook only exists when you use abbreviations or letter-based key triggers, and keeps the last 64 typed chars in memory only.
-- **Install:** one-click `Triggo-Setup.exe` (no admin, no questions), the PowerShell one-liner above, or the portable `Triggo.exe` (data lives next to it in `data\`). Every release also has the `Source code (zip)`.
-- **Light and dark theme**, following Windows by default (Settings → Theme), switches instantly.
-- **100 languages** (Settings → Language), with right-to-left layout for Arabic, Persian, Hebrew, Urdu…; fully translated so far: Turkish, English, German, Spanish, French, Arabic. Missing strings fall back to English.
-
-<p align="center">
-  <img src="docs/screenshots/en/02-liste.png" width="720" alt="Triggo in English">
-</p>
-
-<p align="center">
-  <img src="docs/demo/en/adimlar.gif" width="720" alt="Inserting a step and watching the steps run in order">
-  <br><br>
-  <img src="docs/demo/en/cevir.gif" width="720" alt="Searching the picker and adding a Translate step">
-</p>
-
-Build: `dotnet run --project src/Triggo`, tests: `dotnet test`, release build: `./build.ps1`. To add an action, add a `StepDef` in `Core/Catalog.cs` and a `case` in `Engine.RunAction`.
-
-**License:** source-available, all rights reserved by emy-apps. You may read and audit the code, use official releases for free and build it for yourself; modifying it and publishing, re-uploading, distributing, selling or reusing it elsewhere is not allowed without written permission. See [LICENSE](LICENSE).
