@@ -5,7 +5,8 @@
 <h1 align="center">Triggo</h1>
 
 <p align="center">
-  <b>Bir şey olunca bilgisayarın bir şey yapsın.</b><br>
+  <b>Sen tetikle, gerisini Triggo halletsin.</b><br>
+  Örneğin: <b>F6</b>'ya basınca durmadan tıklasın, bir daha basınca dursun.<br>
   Windows için basit ve modern otomasyon uygulaması. Kaynak kodu herkese açık.
 </p>
 
