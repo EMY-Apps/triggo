@@ -1,0 +1,41 @@
+name: Release
+
+# Yeni sürüm: git tag v1.0.0 && git push --tags
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 9.0.x
+
+      - name: Install Inno Setup
+        run: choco install innosetup -y --no-progress
+
+      - name: Build
+        shell: pwsh
+        run: ./build.ps1 -Version ("${{ github.ref_name }}".TrimStart("v"))
+
+      - name: Publish release
+        uses: softprops/action-gh-release@v2
+        with:
+          generate_release_notes: true
+          body: |
+            **Kurulum / Install**
+            - `Triggo-Setup.exe` — tek tık kurulum: indir, çift tıkla. Yönetici izni istemez. / One-click installer: download and double-click, no admin needed.
+            - `Triggo.exe` — taşınabilir, kurulumsuz; verisi yanındaki `data` klasöründe durur. / Portable, no install; data lives next to it in `data`.
+            - `Source code (zip)` — kaynak kodu (Kaynak Kodu Görülebilir Lisans). / Source code (source-available license).
+
+            Windows 10 (1809+) / 11, 64 bit. .NET gerekmez. / No .NET needed.
+          files: |
+            Triggo-Setup.exe
+            Triggo.exe

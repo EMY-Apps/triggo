@@ -1,0 +1,117 @@
+Triggo — Kaynak Kodu Görülebilir Lisans / Source-Available License, v1.0
+
+Copyright (c) 2026 emy-apps (https://github.com/emy-apps)
+Tüm hakları saklıdır. All rights reserved.
+
+Türkçe metin esastır; İngilizce metin kolaylık için verilmiştir.
+The Turkish text governs; the English text is provided for convenience.
+
+================================================================================
+TÜRKÇE
+================================================================================
+
+Triggo'nun kaynak kodu herkesin görebilmesi için yayınlanmıştır. Bu, kodun
+serbestçe kullanılabileceği, değiştirilebileceği ya da yeniden yayınlanabileceği
+anlamına GELMEZ. Yazılımın, kaynak kodunun, tasarımının, adının ve logosunun tüm
+hakları emy-apps'e aittir.
+
+1. İZİN VERİLENLER
+   a) Kaynak kodunu okumak, incelemek ve güvenlik açısından denetlemek.
+   b) emy-apps'in yayınladığı resmi Triggo sürümlerini kendi bilgisayarlarında
+      ücretsiz kullanmak (kişisel ya da iş amaçlı).
+   c) Kaynak kodunu yalnızca kendi bilgisayarında, yalnızca kendi kullanımın
+      için ve değiştirmeden derlemek. Derlediğin kopyayı kimseye veremezsin.
+   d) Hata bildirmek ve öneride bulunmak.
+
+2. YASAK OLANLAR (emy-apps'in önceden verilmiş yazılı izni olmadan)
+   a) Kodu ya da herhangi bir parçasını değiştirmek ve değiştirilmiş hâlini
+      yayınlamak, paylaşmak ya da dağıtmak.
+   b) Yazılımın ya da kaynak kodunun değiştirilmiş veya değiştirilmemiş
+      kopyalarını başka bir yerde yayınlamak, yeniden yüklemek, dağıtmak,
+      satmak, kiralamak ya da alt lisans vermek.
+   c) Kodu ya da parçalarını başka bir yazılımda kullanmak veya ondan türev
+      çalışma oluşturmak.
+   d) "Triggo" adını, logosunu ya da arayüz tasarımını kendi ürünün gibi
+      kullanmak; telif hakkı ve lisans bildirimlerini kaldırmak veya
+      değiştirmek.
+
+3. GITHUB ÜZERİNDE ÇATALLAMA (FORK)
+   GitHub'ın Kullanım Koşulları, herkese açık depoları GitHub içinde görüntüleme
+   ve çatallama (fork) imkânı verir. Bu imkân yalnızca GitHub'ın kendi
+   özellikleriyle sınırlıdır; çatallanmış koddaki değişiklikleri yayınlama,
+   dağıtma ya da kullanma hakkı vermez. 2. maddedeki yasaklar çatallar için de
+   geçerlidir.
+
+4. KATKILAR
+   Bu depoya bir katkı (örneğin pull request) gönderirsen, katkını emy-apps'in
+   süresiz, geri alınamaz, dünya çapında ve ücretsiz olarak kullanmasına,
+   değiştirmesine ve yayınlamasına izin vermiş olursun. Katkı göndermek sana
+   bu lisansın dışında bir hak vermez.
+
+5. ÜÇÜNCÜ TARAF BİLEŞENLER
+   Triggo, kendi lisanslarına tabi olan üçüncü taraf bileşenler kullanır (örneğin
+   Vosk konuşma tanıma: Apache-2.0; NuGet paketleri: MIT). Bu lisans o
+   bileşenleri kapsamaz; onlar kendi lisanslarıyla kullanılır.
+
+6. SONA ERME
+   Bu lisansın herhangi bir koşuluna uymazsan sana tanınan bütün izinler
+   kendiliğinden sona erer.
+
+7. GARANTİ YOKTUR
+   Yazılım "OLDUĞU GİBİ", hiçbir açık ya da örtülü garanti olmadan sunulur.
+   emy-apps, yazılımın kullanımından doğan hiçbir zarardan sorumlu tutulamaz.
+
+İzin almak için: https://github.com/emy-apps
+
+================================================================================
+ENGLISH
+================================================================================
+
+Triggo's source code is published so that everyone can see it. This does NOT
+mean the code may be freely used, modified or republished. All rights in the
+software, its source code, design, name and logo belong to emy-apps.
+
+1. YOU MAY
+   a) Read, study and security-audit the source code.
+   b) Use official Triggo releases published by emy-apps on your own computers
+      free of charge (personal or business use).
+   c) Build the unmodified source code on your own computer, for your own use
+      only. You may not give the build to anyone.
+   d) Report bugs and make suggestions.
+
+2. YOU MAY NOT (without prior written permission from emy-apps)
+   a) Modify the code or any part of it and publish, share or distribute the
+      modified version.
+   b) Publish, re-upload, distribute, sell, rent or sublicense copies of the
+      software or the source code, modified or not.
+   c) Use the code or any part of it in other software or create derivative
+      works from it.
+   d) Use the "Triggo" name, logo or user interface design as your own product,
+      or remove or alter copyright and license notices.
+
+3. FORKING ON GITHUB
+   GitHub's Terms of Service let users view and fork public repositories within
+   GitHub. That is limited to GitHub's own features and grants no right to
+   publish, distribute or use changes made in a fork. The restrictions in
+   section 2 apply to forks as well.
+
+4. CONTRIBUTIONS
+   If you submit a contribution to this repository (for example a pull
+   request), you grant emy-apps a perpetual, irrevocable, worldwide, royalty-free
+   right to use, modify and publish it. Contributing gives you no rights beyond
+   this license.
+
+5. THIRD-PARTY COMPONENTS
+   Triggo uses third-party components under their own licenses (for example Vosk
+   speech recognition: Apache-2.0; NuGet packages: MIT). This license does not
+   cover them; they are used under their own licenses.
+
+6. TERMINATION
+   If you break any term of this license, all permissions granted to you end
+   automatically.
+
+7. NO WARRANTY
+   The software is provided "AS IS", without warranty of any kind, express or
+   implied. emy-apps is not liable for any damage arising from its use.
+
+For permission requests: https://github.com/emy-apps

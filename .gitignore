@@ -1,0 +1,17 @@
+# Derleme çıktıları
+bin/
+obj/
+/Triggo.exe
+/Triggo-Setup.exe
+/Makro.exe
+/Makro-Setup.exe
+*.user
+.vs/
+.vscode/
+.idea/
+
+# Uygulamanın kendi verisi (makrolar, ayarlar, şifreli parolalar) asla depoya girmez
+data/
+*.log
+__pycache__/
+*.pyc

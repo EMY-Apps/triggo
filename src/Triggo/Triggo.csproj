@@ -1,0 +1,42 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows10.0.19041.0</TargetFramework>
+    <SupportedOSPlatformVersion>10.0.17763.0</SupportedOSPlatformVersion>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>Triggo</AssemblyName>
+    <RootNamespace>Triggo</RootNamespace>
+    <ApplicationIcon>Assets\triggo.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Version>1.3.0</Version>
+    <Product>Triggo</Product>
+    <Company>emy-apps</Company>
+    <Authors>emy-apps</Authors>
+    <Copyright>Copyright (c) 2026 emy-apps. All rights reserved.</Copyright>
+    <Description>Simple, modern macro automation for Windows</Description>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <NoWarn>$(NoWarn);CA1416;WFO0003</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\triggo.ico" />
+    <Resource Include="Assets\logo.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Diller: Lang klasöründeki çeviriler exe'nin içine gömülür -->
+    <EmbeddedResource Include="Lang\*.json" LogicalName="lang.%(Filename).json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Management" Version="9.0.0" />
+    <!-- Ses tanıma: yerel kütüphaneleri (47 MB) exe'ye girmez; sesli komut açılınca bir kez indirilir (Core/Voice.cs) -->
+  </ItemGroup>
+
+</Project>
+
